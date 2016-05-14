@@ -12,6 +12,13 @@ sudo debootstrap --variant=buildd --arch=amd64 trusty trusty http://mirrors.163.
 
 5、进入镜像后是root。
    apt-get install vim
-   .....
+   
+   apt-get install ping
+   
+   apt-get install iptables
 
+   apt-get install ufw
+   
+   apt-get install 
+   
 
