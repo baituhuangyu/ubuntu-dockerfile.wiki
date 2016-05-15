@@ -24,3 +24,6 @@ sudo debootstrap --variant=buildd --arch=amd64 trusty trusty http://mirrors.163.
    有人说docker的container需要...
    http://stackoverflow.com/questions/27556328/giving-full-access-to-eth1-to-docker-container
 
+   pppoeconfig
+
+
