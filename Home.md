@@ -19,6 +19,5 @@ sudo debootstrap --variant=buildd --arch=amd64 trusty trusty http://mirrors.163.
 
    apt-get install ufw
    
-   apt-get install 
-   
+   apt-get install pppoeconf   
 
